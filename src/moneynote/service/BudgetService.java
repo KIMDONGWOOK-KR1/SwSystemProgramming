@@ -77,7 +77,7 @@ public class BudgetService {
      * @param month      판정할 달
      * @return 사용액, 한도, 판정 단계를 담은 현황
      */
-    public BudgetStatus statusOf(int categoryId, YearMonth month) {
+    private BudgetStatus statusOf(int categoryId, YearMonth month) {
         String name = categories.nameOf(categoryId);
         long used = statistics.expenseOf(categoryId, month);
         Optional<Budget> budget = budgets.find(categoryId, month);
@@ -110,11 +110,7 @@ public class BudgetService {
         return BudgetStatus.Level.NORMAL;
     }
 
-    /**
-     * 예산 저장소. 종료할 때 저장하는 데 쓴다.
-     *
-     * @return 예산 저장소. 종료할 때 저장하는 데 쓴다.
-     */
+    /** {@return 예산 저장소} 종료할 때 저장하는 데 쓴다. */
     public BudgetRepository repository() {
         return budgets;
     }

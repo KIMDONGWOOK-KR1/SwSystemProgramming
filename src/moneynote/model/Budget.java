@@ -22,29 +22,17 @@ public class Budget {
         this.limitAmount = limitAmount;
     }
 
-    /**
-     * 지출 분류 id.
-     *
-     * @return 지출 분류 id
-     */
+    /** {@return 지출 분류 id} */
     public int categoryId() {
         return categoryId;
     }
 
-    /**
-     * 적용할 달.
-     *
-     * @return 적용할 달
-     */
+    /** {@return 적용할 달} */
     public YearMonth month() {
         return month;
     }
 
-    /**
-     * 한도(원).
-     *
-     * @return 한도(원)
-     */
+    /** {@return 한도(원)} */
     public long limitAmount() {
         return limitAmount;
     }

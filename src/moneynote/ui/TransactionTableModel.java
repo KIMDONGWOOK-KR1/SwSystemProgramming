@@ -45,15 +45,6 @@ public class TransactionTableModel extends AbstractTableModel {
         return rows.get(rowIndex);
     }
 
-    /**
-     * 표에 보이는 모든 거래 (읽기 전용).
-     *
-     * @return 표에 보이는 모든 거래 (읽기 전용)
-     */
-    public List<Transaction> rows() {
-        return List.copyOf(rows);
-    }
-
     @Override
     public int getRowCount() {
         return rows.size();

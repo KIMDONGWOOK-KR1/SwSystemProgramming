@@ -24,20 +24,12 @@ public class Category {
         this.seeded = seeded;
     }
 
-    /**
-     * 분류 id.
-     *
-     * @return 분류 id
-     */
+    /** {@return 분류 id} */
     public int id() {
         return id;
     }
 
-    /**
-     * 분류 이름.
-     *
-     * @return 분류 이름
-     */
+    /** {@return 분류 이름} */
     public String name() {
         return name;
     }
@@ -51,20 +43,12 @@ public class Category {
         this.name = name;
     }
 
-    /**
-     * 이 분류를 쓸 수 있는 거래 유형.
-     *
-     * @return 이 분류를 쓸 수 있는 거래 유형
-     */
+    /** {@return 이 분류를 쓸 수 있는 거래 유형} */
     public TransactionType type() {
         return type;
     }
 
-    /**
-     * 최초 실행 때 만든 기본 분류이면 true.
-     *
-     * @return 최초 실행 때 만든 기본 분류이면 true
-     */
+    /** {@return 최초 실행 때 만든 기본 분류이면 true} */
     public boolean seeded() {
         return seeded;
     }

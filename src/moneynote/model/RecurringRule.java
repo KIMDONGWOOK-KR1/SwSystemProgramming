@@ -40,56 +40,32 @@ public class RecurringRule {
         this.lastGenerated = lastGenerated;
     }
 
-    /**
-     * 규칙 id.
-     *
-     * @return 규칙 id
-     */
+    /** {@return 규칙 id} */
     public int id() {
         return id;
     }
 
-    /**
-     * 지출 분류 id.
-     *
-     * @return 지출 분류 id
-     */
+    /** {@return 지출 분류 id} */
     public int categoryId() {
         return categoryId;
     }
 
-    /**
-     * 매월 금액(원).
-     *
-     * @return 매월 금액(원)
-     */
+    /** {@return 매월 금액(원)} */
     public long amount() {
         return amount;
     }
 
-    /**
-     * 매월 결제일, 1~31.
-     *
-     * @return 매월 결제일, 1~31
-     */
+    /** {@return 매월 결제일, 1~31} */
     public int dayOfMonth() {
         return dayOfMonth;
     }
 
-    /**
-     * 생성될 거래의 메모.
-     *
-     * @return 생성될 거래의 메모
-     */
+    /** {@return 생성될 거래의 메모} */
     public String memo() {
         return memo;
     }
 
-    /**
-     * 켜져 있으면 true.
-     *
-     * @return 켜져 있으면 true
-     */
+    /** {@return 켜져 있으면 true} */
     public boolean active() {
         return active;
     }
@@ -103,11 +79,7 @@ public class RecurringRule {
         this.active = active;
     }
 
-    /**
-     * 마지막으로 거래를 만든 달, 아직 없으면 null.
-     *
-     * @return 마지막으로 거래를 만든 달, 아직 없으면 null
-     */
+    /** {@return 마지막으로 거래를 만든 달, 아직 없으면 null} */
     public YearMonth lastGenerated() {
         return lastGenerated;
     }

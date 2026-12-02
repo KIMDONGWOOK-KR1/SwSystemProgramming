@@ -80,58 +80,28 @@ public class TransactionFilter {
         return this;
     }
 
-    /**
-     * 시작일, 없으면 null.
-     *
-     * @return 시작일, 없으면 null
-     */
+    /** {@return 시작일, 없으면 null} */
     public LocalDate from() {
         return from;
     }
 
-    /**
-     * 종료일, 없으면 null.
-     *
-     * @return 종료일, 없으면 null
-     */
+    /** {@return 종료일, 없으면 null} */
     public LocalDate to() {
         return to;
     }
 
-    /**
-     * 유형 조건, 없으면 null.
-     *
-     * @return 유형 조건, 없으면 null
-     */
+    /** {@return 유형 조건, 없으면 null} */
     public TransactionType type() {
         return type;
     }
 
-    /**
-     * 분류 조건, 없으면 null.
-     *
-     * @return 분류 조건, 없으면 null
-     */
+    /** {@return 분류 조건, 없으면 null} */
     public Integer categoryId() {
         return categoryId;
     }
 
-    /**
-     * 앞뒤 공백을 뗀 키워드, 없으면 null.
-     *
-     * @return 앞뒤 공백을 뗀 키워드, 없으면 null
-     */
+    /** {@return 앞뒤 공백을 뗀 키워드, 없으면 null} */
     public String keyword() {
         return keyword;
-    }
-
-    /**
-     * 기간이 뒤바뀐 채 입력됐는지. 화면에서 사용자에게 알리는 데 쓴다.
-     *
-     * @param originalFrom 사용자가 시작일로 입력한 값
-     * @return 시작일과 종료일을 맞바꿨으면 true
-     */
-    public boolean swapped(LocalDate originalFrom) {
-        return originalFrom != null && from != null && !originalFrom.equals(from);
     }
 }

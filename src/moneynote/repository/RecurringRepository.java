@@ -34,11 +34,7 @@ public class RecurringRepository {
         this.file = file;
     }
 
-    /**
-     * 등록 순서대로 모든 규칙 (읽기 전용).
-     *
-     * @return 등록 순서대로 모든 규칙 (읽기 전용)
-     */
+    /** {@return 등록 순서대로 모든 규칙 (읽기 전용)} */
     public List<RecurringRule> findAll() {
         return List.copyOf(items);
     }

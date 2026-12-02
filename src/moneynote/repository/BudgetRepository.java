@@ -26,16 +26,6 @@ public class BudgetRepository {
     }
 
     /**
-     * 한 달의 예산 목록.
-     *
-     * @param month 달
-     * @return 그 달에 정한 예산
-     */
-    public List<Budget> findByMonth(YearMonth month) {
-        return items.stream().filter(b -> b.month().equals(month)).toList();
-    }
-
-    /**
      * 한 분류, 한 달의 예산.
      *
      * @param categoryId 분류 id

@@ -1,7 +1,15 @@
 package moneynote.service;
 
-/** 한 분류의 예산 대비 사용 현황. (F8) */
-public class BudgetStatus {
+/**
+ * 한 분류의 예산 대비 사용 현황. (F8)
+ *
+ * @param categoryId   지출 분류 id
+ * @param categoryName 분류 이름
+ * @param used         사용액(원)
+ * @param limit        한도(원), 없으면 0
+ * @param level        판정 단계
+ */
+public record BudgetStatus(int categoryId, String categoryName, long used, long limit, Level level) {
 
     /** 예산 사용률 판정 단계. */
     public enum Level {
@@ -20,82 +28,10 @@ public class BudgetStatus {
             this.label = label;
         }
 
-        /**
-         * 화면에 보이는 한글 이름.
-         *
-         * @return 화면에 보이는 한글 이름
-         */
+        /** {@return 화면에 보이는 한글 이름} */
         public String label() {
             return label;
         }
-    }
-
-    private final int categoryId;
-    private final String categoryName;
-    private final long used;
-    private final long limit;
-    private final Level level;
-
-    /**
-     * 현황을 만든다.
-     *
-     * @param categoryId   지출 분류 id
-     * @param categoryName 분류 이름
-     * @param used         사용액(원)
-     * @param limit        한도(원), 없으면 0
-     * @param level        판정 단계
-     */
-    public BudgetStatus(int categoryId, String categoryName, long used, long limit, Level level) {
-        this.categoryId = categoryId;
-        this.categoryName = categoryName;
-        this.used = used;
-        this.limit = limit;
-        this.level = level;
-    }
-
-    /**
-     * 지출 분류 id.
-     *
-     * @return 지출 분류 id
-     */
-    public int categoryId() {
-        return categoryId;
-    }
-
-    /**
-     * 분류 이름.
-     *
-     * @return 분류 이름
-     */
-    public String categoryName() {
-        return categoryName;
-    }
-
-    /**
-     * 사용액(원).
-     *
-     * @return 사용액(원)
-     */
-    public long used() {
-        return used;
-    }
-
-    /**
-     * 한도(원), 없으면 0.
-     *
-     * @return 한도(원), 없으면 0
-     */
-    public long limit() {
-        return limit;
-    }
-
-    /**
-     * 판정 단계.
-     *
-     * @return 판정 단계
-     */
-    public Level level() {
-        return level;
     }
 
     /**

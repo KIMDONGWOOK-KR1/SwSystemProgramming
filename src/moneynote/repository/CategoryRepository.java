@@ -31,11 +31,7 @@ public class CategoryRepository {
         this.file = file;
     }
 
-    /**
-     * 등록 순서대로 모든 분류 (읽기 전용).
-     *
-     * @return 등록 순서대로 모든 분류 (읽기 전용)
-     */
+    /** {@return 등록 순서대로 모든 분류 (읽기 전용)} */
     public List<Category> findAll() {
         return List.copyOf(items);
     }

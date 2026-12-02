@@ -202,11 +202,7 @@ public class LedgerService {
         categories.remove(categoryId);
     }
 
-    /**
-     * 분류 저장소. 화면이 분류 목록을 채우는 데 쓴다.
-     *
-     * @return 분류 저장소. 화면이 분류 목록을 채우는 데 쓴다.
-     */
+    /** {@return 분류 저장소} 화면이 분류 목록을 채우는 데 쓴다. */
     public CategoryRepository categories() {
         return categories;
     }
