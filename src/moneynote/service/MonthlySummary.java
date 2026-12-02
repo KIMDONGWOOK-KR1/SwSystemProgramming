@@ -2,59 +2,17 @@ package moneynote.service;
 
 import java.time.YearMonth;
 
-/** 한 달의 수지 요약과 전월 대비 증감. (F6) */
-public class MonthlySummary {
-
-    private final YearMonth month;
-    private final long income;
-    private final long expense;
-    private final long previousExpense;
-    private final boolean hasPrevious;
-
-    /**
-     * 요약을 만든다.
-     *
-     * @param month           요약한 달
-     * @param income          총수입(원)
-     * @param expense         총지출(원)
-     * @param previousExpense 전월 총지출(원)
-     * @param hasPrevious     전월에 거래가 하나라도 있으면 true
-     */
-    public MonthlySummary(YearMonth month, long income, long expense,
-                          long previousExpense, boolean hasPrevious) {
-        this.month = month;
-        this.income = income;
-        this.expense = expense;
-        this.previousExpense = previousExpense;
-        this.hasPrevious = hasPrevious;
-    }
-
-    /**
-     * 요약한 달.
-     *
-     * @return 요약한 달
-     */
-    public YearMonth month() {
-        return month;
-    }
-
-    /**
-     * 총수입(원).
-     *
-     * @return 총수입(원)
-     */
-    public long income() {
-        return income;
-    }
-
-    /**
-     * 총지출(원).
-     *
-     * @return 총지출(원)
-     */
-    public long expense() {
-        return expense;
-    }
+/**
+ * 한 달의 수지 요약과 전월 대비 증감. (F6)
+ *
+ * @param month           요약한 달
+ * @param income          총수입(원)
+ * @param expense         총지출(원)
+ * @param previousExpense 전월 총지출(원)
+ * @param hasPrevious     전월에 거래가 하나라도 있으면 true
+ */
+public record MonthlySummary(YearMonth month, long income, long expense,
+                             long previousExpense, boolean hasPrevious) {
 
     /**
      * 잔액. 음수면 그 달에 번 것보다 많이 썼다는 뜻이다.
@@ -65,11 +23,7 @@ public class MonthlySummary {
         return income - expense;
     }
 
-    /**
-     * 전월 대비 지출 증감액(원), 늘었으면 양수.
-     *
-     * @return 전월 대비 지출 증감액(원), 늘었으면 양수
-     */
+    /** {@return 전월 대비 지출 증감액(원), 늘었으면 양수} */
     public long expenseDelta() {
         return expense - previousExpense;
     }

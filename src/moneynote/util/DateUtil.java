@@ -10,8 +10,6 @@ public final class DateUtil {
 
     /** 날짜 형식 yyyy-MM-dd. */
     public static final DateTimeFormatter DATE = DateTimeFormatter.ofPattern("yyyy-MM-dd");
-    /** 월 형식 yyyy-MM. */
-    public static final DateTimeFormatter MONTH = DateTimeFormatter.ofPattern("yyyy-MM");
 
     private DateUtil() {
     }

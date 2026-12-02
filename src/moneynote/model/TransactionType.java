@@ -13,11 +13,7 @@ public enum TransactionType {
         this.label = label;
     }
 
-    /**
-     * 화면에 보이는 한글 이름.
-     *
-     * @return 화면에 보이는 한글 이름
-     */
+    /** {@return 화면에 보이는 한글 이름} */
     public String label() {
         return label;
     }
