@@ -38,7 +38,7 @@ src/moneynote/
   ui/            Swing 화면
   util/          날짜·금액 변환
 test/            SmokeTest (JUnit 없이 순수 Java)
-tools/           보고서 그림·제출물 생성 스크립트
+tools/           보고서 그림·제출물 생성 스크립트 (GitHub 저장소에만 있고 제출용 소스 zip 에는 없다)
 ```
 
 화면은 서비스만 부르고 서비스가 저장소를 부른다. 검증 규칙은 서비스에 모여 있어서
